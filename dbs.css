@@ -1,0 +1,116 @@
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: #f0eaf8;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 60%;
+            max-width: 850px;
+            margin: 20px auto;
+        }
+
+        .header {
+            background-color: white;
+            border-radius: 8px;
+            padding: 25px 30px;
+            border-top: 12px solid #673ab7;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+            margin-bottom: 18px;
+        }
+
+        .header h1 {
+            margin: 0 0 20px;
+            font-size: 36px;
+            font-weight: 400;
+        }
+
+        .header p {
+            font-size: 16px;
+            color: #444;
+            line-height: 1.5;
+        }
+
+        .required {
+            color: #d93025;
+        }
+
+        .form-box {
+            background-color: white;
+            border-radius: 8px;
+            padding: 30px;
+            margin-bottom: 18px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+        }
+
+        .form-box label {
+            display: block;
+            font-size: 18px;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+
+        .description {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 35px;
+        }
+
+        input {
+            width: 55%;
+            border: none;
+            border-bottom: 2px solid #ddd;
+            padding: 10px 0;
+            font-size: 16px;
+            outline: none;
+        }
+
+        input:focus {
+            border-bottom: 2px solid #673ab7;
+        }
+
+        input::placeholder {
+            color: #777;
+        }
+
+        .submit {
+            background-color: #673ab7;
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            font-size: 16px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .submit:hover {
+            background-color: #512da8;
+        }
+
+        .footer {
+            color: #666;
+            font-size: 13px;
+            margin-top: 25px;
+            padding-bottom: 30px;
+        }
+
+        @media (max-width: 700px) {
+            .container {
+                width: 95%;
+            }
+
+            .header h1 {
+                font-size: 28px;
+            }
+
+            input {
+                width: 90%;
+            }
+        }
+        .container a:hover:not(.active) {background-color: #05b93b;}
+
